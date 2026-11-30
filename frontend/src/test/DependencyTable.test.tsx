@@ -41,7 +41,7 @@ describe('DependencyTable', () => {
   it('calls onFilterChange when vulnerable checkbox toggled', () => {
     const onFilterChange = vi.fn()
     render(<DependencyTable deps={DEPS} isLoading={false} onFilterChange={onFilterChange} />)
-    const checkbox = screen.getByRole('checkbox')
+    const checkbox = screen.getByLabelText(/Vulnerable only/i)
     fireEvent.click(checkbox)
     expect(onFilterChange).toHaveBeenCalledWith('', true)
   })
