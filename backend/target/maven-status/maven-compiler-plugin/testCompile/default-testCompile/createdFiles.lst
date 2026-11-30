@@ -1,0 +1,6 @@
+com\example\depwatch\scan\VersionComparatorTest.class
+com\example\depwatch\integration\ProjectIntegrationTest.class
+com\example\depwatch\registry\NpmClientTest.class
+com\example\depwatch\parser\PomXmlParserTest.class
+com\example\depwatch\parser\RequirementsTxtParserTest.class
+com\example\depwatch\parser\PackageJsonParserTest.class

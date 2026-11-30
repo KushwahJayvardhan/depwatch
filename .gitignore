@@ -1,0 +1,18 @@
+# Secrets — never commit
+.env
+
+# Java build output
+depwatch-api/target/
+
+# Node
+depwatch-ui/node_modules/
+depwatch-ui/dist/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

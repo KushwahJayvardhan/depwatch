@@ -1,0 +1,6 @@
+D:\Coding projects\dependency freshness dashboard\depwatch-api\src\test\java\com\example\depwatch\integration\ProjectIntegrationTest.java
+D:\Coding projects\dependency freshness dashboard\depwatch-api\src\test\java\com\example\depwatch\parser\PackageJsonParserTest.java
+D:\Coding projects\dependency freshness dashboard\depwatch-api\src\test\java\com\example\depwatch\parser\PomXmlParserTest.java
+D:\Coding projects\dependency freshness dashboard\depwatch-api\src\test\java\com\example\depwatch\parser\RequirementsTxtParserTest.java
+D:\Coding projects\dependency freshness dashboard\depwatch-api\src\test\java\com\example\depwatch\registry\NpmClientTest.java
+D:\Coding projects\dependency freshness dashboard\depwatch-api\src\test\java\com\example\depwatch\scan\VersionComparatorTest.java
